@@ -10,13 +10,13 @@ import uuid
 import google.generativeai as genai
 
 app = Flask(__name__)
-app.secret_key = "98hg&34iuh234087hfsdk!@#Fskjdfkj23"
+app.secret_key = ""
 app.config['UPLOAD_FOLDER'] = 'uploads'
 os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
 app.config['MONGO_URI'] = "mongodb://localhost:27017/labapp"
 mongo = PyMongo(app)
 
-GEMINI_API_KEY = "AIzaSyBp-vHY1gnVsXzQ73Jt6r0e8CZ0K1WWgVY"
+GEMINI_API_KEY = ""
 genai.configure(api_key=GEMINI_API_KEY)
 
 LANGUAGES = {
