@@ -1,0 +1,6 @@
+flask
+pymongo
+gtts
+googletrans==4.0.0-rc1
+PyMuPDF
+google-generativeai
